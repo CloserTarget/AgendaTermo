@@ -1,0 +1,179 @@
+/* Reset e configurações básicas */
+* {
+    margin: 5;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+     background-image: url("/static/img/TeD.png");
+    background-size: cover; /* Cobrir toda a tela */
+    background-position: center; /* Centralizar */
+    background-repeat: no-repeat; /* Não repetir */
+    background-attachment: fixed; /* Fixar ao rolar */
+    min-height: 100vh;
+    position: relative;
+}
+
+
+
+.container {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/* Header */
+header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+header h1 {
+    color: white;
+    font-size: 2.5em;
+    margin-bottom: 10px;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+}
+
+header p {
+    color: #E9D5FF;
+    font-size: 1.1em;
+}
+
+/* Form Container */
+.form-container {
+            background: rgba(255, 255, 255, 0.1); /* Fundo transparente */
+            backdrop-filter: blur(20px); /* EFEITO BLUR */
+            -webkit-backdrop-filter: blur(20px); /* Para Safari */
+            border: 1px solid rgba(255, 255, 255, 0.2); /* Borda sutil */
+            padding: 40px;
+            border-radius: 20px; /* Bordas mais arredondadas */
+            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+            margin-bottom: 30px;
+}
+
+.contract-form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+}
+
+.form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+label {
+    display: block;
+    margin-bottom: 8px;
+    color: #ffffff;
+    font-weight: 600;
+    font-size: 14px;
+}
+
+input, select {
+    width: 100%;
+    padding: 15px;
+    border: 2px solid #F3F4F6;
+    border-radius: 8px;
+    font-size: 16px;
+    transition: all 0.3s ease;
+    background-color: #F9FAFB;
+}
+
+input:focus, select:focus {
+    outline: none;
+    border-color: #8B5CF6;
+    background-color: white;
+    box-shadow: 0 0 0 3px rgba(139, 92, 246, 0.1);
+}
+
+input::placeholder {
+    color: #9CA3AF;
+}
+
+/* Botão */
+.btn-generate {
+    background: linear-gradient(135deg, #8B5CF6, #7C3AED);
+    color: white;
+    padding: 18px 30px;
+    border: none;
+    border-radius: 8px;
+    font-size: 18px;
+    font-weight: 600;
+    cursor: pointer;
+    width: 100%;
+    transition: all 0.3s ease;
+    margin-top: 10px;
+}
+
+.btn-generate:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 25px rgba(139, 92, 246, 0.3);
+}
+
+/* Exemplo do Contrato */
+.contract-example {
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+}
+
+.contract-example h3 {
+    color: #374151;
+    margin-bottom: 20px;
+    font-size: 1.4em;
+}
+
+.example-image {
+    text-align: center;
+    border: 2px dashed #D1D5DB;
+    border-radius: 8px;
+    padding: 20px;
+    background-color: #F9FAFB;
+}
+
+.example-image img {
+    max-width: 100%;
+    border-radius: 6px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.image-fallback {
+    color: #6B7280;
+    font-style: italic;
+    padding: 40px 0;
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+    .container {
+        padding: 15px;
+    }
+    
+    .form-container {
+        padding: 25px;
+    }
+    
+    .form-row {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+    
+    header h1 {
+        font-size: 2em;
+    }
+    
+    input, select {
+        padding: 12px;
+    }
+}
